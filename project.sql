@@ -1,0 +1,5 @@
+CREATE DATABASE IF NOT EXISTS farm2market;
+
+USE farm2market;
+
+SELECT DATABASE();
